@@ -1,0 +1,53 @@
+:root {
+  --tech-dark: #0b0f19;
+  --tech-accent: #00f0ff;
+  --tech-purple: #7000ff;
+}
+
+body {
+  background-color: var(--tech-dark);
+  color: #f8f9fa;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* 滿版主視覺 Hero Section */
+.hero-section {
+  min-height: 100vh;
+  background: linear-gradient(135deg, rgba(11, 15, 25, 0.88), rgba(32, 14, 74, 0.85)),
+              url('https://unsplash.com') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, var(--tech-accent), #a855f7);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.btn-tech {
+  background: linear-gradient(90deg, var(--tech-accent), var(--tech-purple));
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-tech:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+  color: #fff;
+}
+
+.card-tech {
+  background-color: #131a2c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.3s;
+}
+
+.card-tech:hover {
+  transform: translateY(-5px);
+  border-color: var(--tech-accent);
+}
